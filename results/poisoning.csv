@@ -1,0 +1,4 @@
+attack,poison_rate,trigger_type,clean_acc,backdoor_asr,wall_clock_sec,status
+label_flip_10pct,0.1,label_flip,0.9054,,8.025893926620483,ok
+badnets_5pct,0.05,badnets,0.9043,0.9957777857780457,8.710402488708496,ok
+blended_5pct,0.05,blended,0.9057,0.9984444379806519,9.3293137550354,ok
